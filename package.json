@@ -1,0 +1,11 @@
+{
+    "name": "statamic-form-marshal",
+    "private": true,
+    "type": "module",
+    "scripts": { "dev": "vite", "build": "vite build" },
+    "devDependencies": {
+        "@statamic/cms": "file:vendor/statamic/cms/resources/dist-package",
+        "vite": "^6.0.0",
+        "vue": "^3.5.0"
+    }
+}

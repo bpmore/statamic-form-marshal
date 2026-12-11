@@ -1,0 +1,55 @@
+{
+    "name": "bpmore/statamic-form-marshal",
+    "description": "Find personal and health information requested by Statamic forms.",
+    "type": "statamic-addon",
+    "license": "proprietary",
+    "require": {
+        "php": "^8.3",
+        "bpmore/form-marshal-core": "^1.0",
+        "statamic/cms": "^6.44.2"
+    },
+    "suggest": {
+        "ext-pdo_sqlite": "Enables the default private database for Pro operations. A configured Laravel database connection can be used instead."
+    },
+    "require-dev": {
+        "orchestra/testbench": "^10.11 || ^11.0",
+        "pestphp/pest": "^4.0",
+        "statamic/eloquent-driver": "^5.14"
+    },
+    "autoload": {
+        "psr-4": {
+            "Bpmore\\FormMarshal\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Bpmore\\FormMarshal\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "pest"
+    },
+    "extra": {
+        "statamic": {
+            "name": "Form Marshal",
+            "slug": "form-marshal",
+            "description": "Review the information your forms ask people to share.",
+            "editions": [
+                "free",
+                "pro"
+            ]
+        },
+        "laravel": {
+            "providers": [
+                "Bpmore\\FormMarshal\\ServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "allow-plugins": {
+            "pestphp/pest-plugin": true,
+            "pixelfear/composer-dist-plugin": true
+        },
+        "sort-packages": true
+    }
+}
